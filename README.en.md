@@ -16,6 +16,10 @@ I turn business problems into working solutions. I work with requirements, proce
 
 ## Projects
 
+### [AI Tender Assistant](AI-TENDER.en.md)
+
+A commercial project for tender document analysis, covering requirements, risks and company fit. In development, with private source code.
+
 ### [SHIFT](https://github.com/LosarOS/SHIFT)
 
 Workspaces for Windows that bring apps, folders and links together. Appearance and widgets can be applied separately.
