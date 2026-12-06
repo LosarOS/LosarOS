@@ -1,43 +1,41 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/personal/hero-ru-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/personal/hero-ru-light.svg">
-  <img src="assets/personal/hero-ru-light.svg" alt="Роман / LosarOS — системная и бизнес-аналитика, разработка, веб и ИИ" width="100%">
-</picture>
+<p align="center">
+  <img src="assets/portrait.png" alt="Роман — автор профиля LosarOS" width="144">
+</p>
 
-[English](README.en.md) · [Проекты](#проекты)
+<h1 align="center">Роман · LosarOS</h1>
 
-## Привет, я Роман
+<p align="center">
+  Системный и бизнес-аналитик · Разработчик
+</p>
 
-<img src="assets/portrait.png" alt="Роман — автор профиля LosarOS" width="128">
+<p align="center">
+  <a href="README.en.md">English</a> · <a href="#проекты">Проекты</a>
+</p>
 
-**Я системный и бизнес-аналитик и разработчик.**
-
-Работаю с требованиями, логикой систем и бизнес-процессами в **ELMA**. Мне нравится разбираться в задаче: что нужно человеку, как должна вести себя система и что понадобится для реализации.
-
-У меня **год коммерческой практики** и **около 4,5 лет с C#**. Сейчас расширяю опыт в веб-разработке и изучаю ИИ-агентов: пробую подходы на своих проектах и довожу идеи до приложений, которыми можно пользоваться.
+Разбираюсь в задачах бизнеса и превращаю их в работающие решения. Работаю с требованиями, процессами и ELMA, создаю приложения для Windows и веба, изучаю ИИ-агентов.
 
 ## Проекты
 
 ### [SHIFT](https://github.com/LosarOS/SHIFT)
 
-Я сделал SHIFT для тех, кто перед работой за компьютером открывает один и тот же набор приложений, папок и ссылок. В Windows их можно сохранить как рабочее пространство и запускать по порядку. Обои и виджеты применяются отдельно.
+Рабочие пространства для Windows: приложения, папки и ссылки запускаются вместе, а оформление и виджеты настраиваются отдельно.
 
-[Предварительный выпуск для Windows · 1.0.0-rc.8](https://github.com/LosarOS/SHIFT/releases/tag/v1.0.0-rc.8) · [Проверки в Windows и контрольные суммы](https://github.com/LosarOS/SHIFT/blob/main/reports/RELEASE-PUBLICATION-2026-11-15.md)
+[Windows · 1.0.0-rc.8](https://github.com/LosarOS/SHIFT/releases/tag/v1.0.0-rc.8) · [Проверки](https://github.com/LosarOS/SHIFT/blob/main/reports/RELEASE-PUBLICATION-2026-11-15.md)
 
 ### [Codex Team](https://github.com/LosarOS/codex-team)
 
-Независимое Windows-приложение для разработчиков, которые работают с агентами Codex. Можно отредактировать план задачи, выделить агентам отдельные рабочие копии Git и проверить изменения перед принятием. Приложение использует официальный Codex SDK. Выполнение задачи от начала до конца через живой SDK пока не подтверждено.
+Независимое приложение для работы с агентами Codex: планы задач, изолированные Git-копии и проверка изменений. Использует официальный Codex SDK.
 
-[Предварительный выпуск для Windows · 1.0.0-rc12](https://github.com/LosarOS/codex-team/releases/tag/v1.0.0-rc12) · [Проверки в Windows и контрольные суммы](https://github.com/LosarOS/codex-team/blob/master/reports/RELEASE-PUBLICATION-2026-11-15.md)
+[Windows · 1.0.0-rc12](https://github.com/LosarOS/codex-team/releases/tag/v1.0.0-rc12) · [Проверки](https://github.com/LosarOS/codex-team/blob/master/reports/RELEASE-PUBLICATION-2026-11-15.md)
 
-Оба предварительных выпуска для Windows без цифровой подписи. Полная ручная проверка интерфейсов в Windows ещё впереди.
+Оба Windows-выпуска предварительные и без цифровой подписи. Полная физическая проверка интерфейсов ещё впереди. Сквозная работа Codex Team через живой SDK пока не подтверждена.
 
 ### [Tiny Bunny: Альтернативный взгляд](https://github.com/LosarOS/TinyBunny-Alternative-View)
 
-Неофициальный сюжетный мод на Ren’Py для Windows. Игрок заново проходит IV и V эпизоды: от его решений зависит, кто выживет и чем закончится история. Нужна приобретённая копия «Зайчика». В этом выпуске нет новой озвучки.
+Неофициальный сюжетный мод для Windows с альтернативными событиями IV–V эпизодов и разными финалами. Для игры нужна приобретённая копия «Зайчика». Новой озвучки нет.
 
-[Первый публичный выпуск · 1.0.0](https://github.com/LosarOS/TinyBunny-Alternative-View/releases/tag/v1.0.0)
+[Выпуск 1.0.0](https://github.com/LosarOS/TinyBunny-Alternative-View/releases/tag/v1.0.0) · Ren’Py
 
 ### ТМ XXI
 
-Сайт мебельного бизнеса. Заказчик может посмотреть готовые работы, узнать о производстве и отправить заявку. Проект на React, JavaScript, Vite и Tailwind CSS. Исходники закрыты.
+Сайт мебельного бизнеса с галереей работ, информацией о производстве и формой заявки. React, JavaScript, Vite и Tailwind CSS. Исходники закрыты.
